@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pre-tokenized datasets & model checkpoints (reproducible locally)
+data/
+*.bin
+*.pt
+
+# Gradio / OS files
+gradio_cached_examples/
+.DS_Store
+Thumbs.db
